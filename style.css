@@ -1,0 +1,93 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#15173D;
+color:#EEEEEE;
+height:100vh;
+}
+
+/* Header */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#25343F;
+}
+
+.logo{
+color:#EEEEEE;
+font-size:28px;
+}
+
+/* Navigation Buttons */
+
+nav{
+display:flex;
+gap:20px;
+}
+
+.nav-btn{
+background:#355872;
+color:#EEEEEE;
+border:none;
+padding:10px 25px;
+font-size:16px;
+border-radius:25px;
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+.nav-btn:hover{
+background:#EEEEEE;
+color:#15173D;
+transform:scale(1.1);
+box-shadow:0 0 15px #355872;
+}
+
+/* Hero Section */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+gap:20px;
+}
+
+.hero h2{
+font-size:50px;
+}
+
+.hero p{
+font-size:18px;
+color:#cfd3d6;
+}
+
+/* Main Button */
+
+.main-btn{
+background:#355872;
+color:#EEEEEE;
+border:none;
+padding:15px 40px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.main-btn:hover{
+background:#EEEEEE;
+color:#15173D;
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
