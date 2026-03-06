@@ -24,6 +24,28 @@ background:#25343F;
 .logo{
 color:#EEEEEE;
 font-size:28px;
+animation:logoAnimation 3s ease-in-out infinite;
+}
+
+/* Keyframe Animation */
+
+@keyframes logoAnimation{
+
+0%{
+transform:translateY(0);
+text-shadow:0 0 5px #355872;
+}
+
+50%{
+transform:translateY(-6px);
+text-shadow:0 0 20px #355872;
+}
+
+100%{
+transform:translateY(0);
+text-shadow:0 0 5px #355872;
+}
+
 }
 
 /* Navigation Buttons */
